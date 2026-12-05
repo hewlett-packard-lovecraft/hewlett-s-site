@@ -5,6 +5,6 @@ services:
     ports:
       - "8910:80" # dont interfere with caddy
     volumes:
-      - "./hewlett-s-site:/data/www:ro"
+      - "./hewlett-s-site:/usr/share/nginx/html:ro"
       - "./nginx/nginx.conf:/etc/nginx/conf.d/nginx.conf:ro"
     restart: unless-stopped
