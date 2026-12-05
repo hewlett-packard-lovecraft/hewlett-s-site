@@ -53,7 +53,8 @@ a {
 }
 @font-face {
   font-family: "px437_cl_stingray_8x16regular";
-  src: url("../assets/fonts/press-start-webfont.woff2") format("woff2"),
+  src:
+    url("../assets/fonts/press-start-webfont.woff2") format("woff2"),
     url("../assets/fonts/press-start-webfont.woff") format("woff");
   font-weight: normal;
   font-style: normal;
