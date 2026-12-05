@@ -1,9 +1,7 @@
 services:
   nginx:
     image: nginx:latest
-    container_name: nginx_service
-    env_file:
-      - .env
+    container_name: hewlett-s-site
     ports:
       - "8910:80" # dont interfere with caddy
     volumes:
